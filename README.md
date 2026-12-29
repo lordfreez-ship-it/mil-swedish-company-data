@@ -44,6 +44,8 @@ MIL answers from the registers, never from memory. If a value is unknown, MIL sa
 | **Verified** | 0.02 USDC | The full current state (VAT, F-tax, employer registration, size, addresses, …), each value with source, verification status and freshness |
 | **Intelligence** | 0.08 USDC | Verified + change history, events, digitally filed annual reports with trends, rule-based signals. Charged as Verified when it would add nothing |
 
+**Check before you buy, free:** the MCP tool `check_financials`, or `GET https://www.milquery.com/v1/company/{organisation_number}/financials/availability`, lists which financial years MIL holds for a company, and the price. Only annual reports filed digitally are covered. On 29 December 2026 that was 65.6% of active limited companies, and 29% of those with 50 or more employees.
+
 Pay per call with **x402** (USDC on Base, no account), or open a **card account** for companies (monthly invoice or prepaid credit, Swedish moms): `GET https://www.milquery.com/v1/billing`.
 
 ## What MIL does not do
