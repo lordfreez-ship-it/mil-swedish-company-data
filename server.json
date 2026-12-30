@@ -2,13 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.lordfreez-ship-it/mil",
   "title": "MIL — Machine Intelligence Layer",
-  "description": "Swedish company data (Bolagsverket, SCB) for AI agents, verified, with history and annual reports",
+  "description": "Swedish company data for AI agents: Bolagsverket, SCB, annual reports. Free to try, then 1 cent",
   "repository": {
     "url": "https://github.com/lordfreez-ship-it/mil-swedish-company-data",
     "source": "github"
   },
   "websiteUrl": "https://www.milquery.com",
-  "version": "0.4.2",
+  "version": "0.5.0",
   "remotes": [
     {
       "type": "streamable-http",
@@ -16,7 +16,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Optional: 'Bearer <MIL API key>' for a Stripe card account. Without it, Basic is free and paid tools are bought per call with x402 (USDC on Base).",
+          "description": "Optional: 'Bearer <MIL API key>' bought by card at https://www.milquery.com/signup, from 20 SEK. Without it, Basic is free, the annual figures of three companies a day are free, and paid tools cost 0.01 USDC per company with x402.",
           "isRequired": false,
           "isSecret": true
         }
